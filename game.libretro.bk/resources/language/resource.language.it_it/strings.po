@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.bk\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-09-01 13:15i\n"
-"PO-Revision-Date: 2026-12-07 11:06+0000\n"
+"PO-Revision-Date: 2026-12-08 07:18+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bk/it_it/>\n"
 "Language: it_it\n"
@@ -27,7 +27,7 @@ msgstr "BK è un emulatore per la serie Soviet Electronica BK: БК-0010, БК-0
 
 msgctxt "#30001"
 msgid "Model (restart)"
-msgstr "Modello (richiede riavvio)"
+msgstr "Modello (riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Peripheral (UP port, restart)"
@@ -43,7 +43,7 @@ msgstr "Usa display a colori"
 
 msgctxt "#30006"
 msgid "Keyboard type (restart)"
-msgstr "Tipo di tastiera (richiede riavvio)"
+msgstr "Tipo di tastiera (riavvio richiesto)"
 
 msgctxt "#30007"
 msgid "Aspect ratio"
@@ -51,15 +51,15 @@ msgstr "Proporzioni"
 
 msgctxt "#30021"
 msgid "Key -> Hotkey -> Color Mode"
-msgstr "Tasto -> Tasto di scelta rapida -> Modalità colore"
+msgstr "Tasto -> Tasto rapido -> Modalità colore"
 
 msgctxt "#30022"
 msgid "Key -> Hotkey -> Soft Reset"
-msgstr "Tasto -> Tasto di scelta rapida -> Ripristino software"
+msgstr "Tasto -> Tasto rapido -> Reimpostazione software"
 
 msgctxt "#30023"
 msgid "Key -> Hotkey -> Hard Reset"
-msgstr "Tasto -> Tasto di scelta rapida -> Ripristino forzato"
+msgstr "Tasto -> Tasto rapido -> Reimpostazione forzata"
 
 msgctxt "#30024"
 msgid "System"
@@ -67,59 +67,59 @@ msgstr "Sistema"
 
 msgctxt "#30025"
 msgid "Configure system parameters."
-msgstr ""
+msgstr "Configura i parametri di sistema."
 
 msgctxt "#30026"
 msgid "Model of the emulated computer."
-msgstr ""
+msgstr "Modello del computer emulato."
 
 msgctxt "#30027"
 msgid "BK-0010"
-msgstr ""
+msgstr "BK-0010"
 
 msgctxt "#30028"
 msgid "BK-0010.01"
-msgstr ""
+msgstr "BK-0010.01"
 
 msgctxt "#30029"
 msgid "BK-0010.01 + FDD"
-msgstr ""
+msgstr "BK-0010.01 + FDD"
 
 msgctxt "#30030"
 msgid "BK-0011M + FDD"
-msgstr ""
+msgstr "BK-0011M + FDD"
 
 msgctxt "#30031"
 msgid "Terak 8510/a"
-msgstr ""
+msgstr "Terak 8510/a"
 
 msgctxt "#30032"
 msgid "Slow BK-0011M"
-msgstr ""
+msgstr "BK-0011M lento"
 
 msgctxt "#30033"
 msgid "None"
-msgstr ""
+msgstr "Nessuno"
 
 msgctxt "#30034"
 msgid "Covox"
-msgstr ""
+msgstr "Covox"
 
 msgctxt "#30035"
 msgid "AY 3 8910"
-msgstr ""
+msgstr "AY 3 8910"
 
 msgctxt "#30036"
 msgid "Mouse (high)"
-msgstr ""
+msgstr "Mouse (alto)"
 
 msgctxt "#30037"
 msgid "Mouse (low)"
-msgstr ""
+msgstr "Mouse (basso)"
 
 msgctxt "#30038"
 msgid "Joystick"
-msgstr ""
+msgstr "Joystick"
 
 msgctxt "#30039"
 msgid "Input"
@@ -127,63 +127,63 @@ msgstr "Input"
 
 msgctxt "#30040"
 msgid "Remap keyboard system keys."
-msgstr ""
+msgstr "Rimappa i tasti di sistema della tastiera."
 
 msgctxt "#30041"
 msgid "Keyboard Layout"
-msgstr ""
+msgstr "Layout della tastiera"
 
 msgctxt "#30042"
 msgid "Key -> Repeat"
-msgstr ""
+msgstr "Tasto -> Repeat"
 
 msgctxt "#30043"
 msgid "Key -> KT"
-msgstr ""
+msgstr "Tasto -> KT"
 
 msgctxt "#30044"
 msgid "Key -> |--->"
-msgstr ""
+msgstr "Tasto -> |--->"
 
 msgctxt "#30045"
 msgid "Key -> |<---"
-msgstr ""
+msgstr "Tasto -> |<---"
 
 msgctxt "#30046"
 msgid "Key -> -|-->"
-msgstr ""
+msgstr "Tasto -> -|-->"
 
 msgctxt "#30047"
 msgid "Key -> Ind Su"
-msgstr ""
+msgstr "Tasto -> Ind Su"
 
 msgctxt "#30048"
 msgid "Key -> Block"
-msgstr ""
+msgstr "Tasto -> Block"
 
 msgctxt "#30049"
 msgid "Key -> Step"
-msgstr ""
+msgstr "Tasto -> Step"
 
 msgctxt "#30050"
 msgid "Key -> Reset"
-msgstr ""
+msgstr "Tasto -> reset"
 
 msgctxt "#30051"
 msgid "Key -> Tab"
-msgstr ""
+msgstr "Tasto -> Tab"
 
 msgctxt "#30052"
 msgid "Key -> Vs"
-msgstr ""
+msgstr "Tasto -> Vs"
 
 msgctxt "#30053"
 msgid "Key -> Rus"
-msgstr ""
+msgstr "Tasto -> Rus"
 
 msgctxt "#30054"
 msgid "Key -> Lat"
-msgstr ""
+msgstr "Tasto -> Lat"
 
 #~ msgctxt "#30003"
 #~ msgid "Keyboard layout"
